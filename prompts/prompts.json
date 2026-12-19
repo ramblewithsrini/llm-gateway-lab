@@ -1,0 +1,14 @@
+{
+  "complaint-summary": {
+    "version": "1.2.0",
+    "task": "summarise",
+    "template": "Summarise this customer complaint in two sentences for a case handler: {text}",
+    "changelog": ["1.0.0 first release", "1.1.0 two-sentence limit", "1.2.0 audience set to case handler"]
+  },
+  "ticket-triage": {
+    "version": "2.0.1",
+    "task": "classify",
+    "template": "Classify this support ticket as billing, fraud, access or other: {text}",
+    "changelog": ["2.0.0 fraud category added", "2.0.1 wording fix"]
+  }
+}
