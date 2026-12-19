@@ -4,7 +4,7 @@ Every request to a large language model passes through one gateway that applies 
 business's rules before and after the model: safety, privacy, cost and audit.
 
 Models are simulated (free, offline) so it runs anywhere and in CI. A real AWS Bedrock
-adapter is included (`BedrockProvider`) but not switched on: live use needs Srini's go-ahead.
+adapter is included (`BedrockProvider`) but not switched on, so the lab runs offline and costs nothing.
 
 ## What it does
 | Control | Where | Behaviour |
@@ -34,5 +34,5 @@ python -m venv .venv && .venv\Scripts\pip install -r requirements.txt
 .venv\Scripts\python -m pytest -q
 ```
 
-## Next (needs Srini's go-ahead; small cost)
+## Next
 Switch providers to Bedrock (Claude + a cheaper model) and run the same eval gate against live models.
